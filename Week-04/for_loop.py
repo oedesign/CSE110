@@ -3,11 +3,11 @@ countries = ["China", "United Kingdom", "United State Of America", "Nigeria", "S
 for i in countries: # we use the for keyword in python when we want to iterate through a list items or variables.
     print(i)
 
-    #For Loops Using Range | range (start stop step)
-# numbers = [1, 2, 3, 4, 5]
+    # For Loops Using Range | range (start, stop, step)
+numbers = [1, 2, 3, 4, 5]
 
-# for i in range(11):
-#     print(i)
+for no in range(1, 5, 2):
+    print(no)
 
 # for i in range(5):
 #     print(i)

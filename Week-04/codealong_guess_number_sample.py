@@ -11,6 +11,7 @@ keep_playing = "yes"
 # As long as they say "yes" we will keep playing
 while keep_playing == "yes":
     magic_number = random.randint(1, 100)
+    print(f"The magic number was {magic_number}")
 
     # this variable will keep track of how many guesses it took
     guess_count = 0
